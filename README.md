@@ -282,4 +282,5 @@ This project is open for educational use, learning purposes, and portfolio demon
 
 _Combining traditional learning with contemporary development practices_
 
-</div> bu nediyor
+</div>
+
